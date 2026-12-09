@@ -1,20 +1,20 @@
 {
-  "name": "voila",
-  "package": "voila",
-  "version": "1.0.0",
-  "title": "مكتبة voila — مكتبة voila للغة APL للغة APL",
-  "description": "مكتبة voila للغة APL. كلمات عربية للغة APL تلف حزمة voila.",
-  "entry": "voila_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "voila"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "voila"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-voila"
+ "name": "voila",
+ "package": "voila",
+ "version": "1.0.0",
+ "title": "مكتبة voila للغة APL",
+ "description": "مكتبة voila للغة APL. كلمات عربية للغة APL تلف حزمة voila.",
+ "entry": "voila_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "voila"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "voila"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-voila"
 }
