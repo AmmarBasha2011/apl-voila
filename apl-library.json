@@ -3,7 +3,7 @@
  "package": "voila",
  "version": "1.0.0",
  "title": "مكتبة voila للغة APL",
- "description": "مكتبة voila للغة APL. كلمات عربية للغة APL تلف حزمة voila.",
+ "description": "تحويل دفاتر Jupyter إلى تطبيقات ويب بأسماء عربية: القوالب والتنفيذ.",
  "entry": "voila_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
